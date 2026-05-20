@@ -4,9 +4,6 @@ const nextConfig = {
     remotePatterns: [],
     formats: ['image/avif', 'image/webp'],
   },
-  experimental: {
-    optimizeCss: true,
-  },
 };
 
 module.exports = nextConfig;
